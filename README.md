@@ -5,3 +5,5 @@ The repo includes an `index.html` file (so it can render a web page), two GitHub
 
 _"Life is unpredictable and control is just an illusion, it makes us feel small and helpless." - 13 reasons why (Henna)_
 
+
+"She called me "a good guy," and that's how I knew I was doomed."
